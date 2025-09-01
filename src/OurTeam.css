@@ -1,0 +1,134 @@
+/* src/OurTeam.css */
+
+/* Section container with dark purple background */
+.section {
+  background-color: #3a1f5c;
+  padding: 80px 20px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper to constrain width */
+.section-wrapper {
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Header within the section */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.hgroup {
+  text-align: center;
+}
+
+.headline {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.section-link {
+  font-size: 1rem;
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Cards grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+/* Each team member card */
+.card {
+  background-color: #4d2871;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Avatar link wrapper styling */
+.avatar-link-wrapper {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Circular image container */
+.circle-container {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image styling */
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* New hover info container (displayed below the cards) */
+.hover-info {
+  margin-top: 40px;
+  background-color: #fff;
+  color: #4d2871;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.hover-info .team-name {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hover-info .team-title {
+  font-size: 1.25rem;
+  margin-bottom: 5px;
+}
+
+.hover-info .team-bio {
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 10px;
+  }
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+  .circle-container {
+    width: 120px;
+    height: 120px;
+  }
+}
